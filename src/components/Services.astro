@@ -1,0 +1,46 @@
+---
+const services = [
+	{
+		title: 'E-commerce',
+		color: '#6265cb',
+		ink: '#f7f7f7',
+		items: ['Tiendas con catálogo grande', 'Pasarelas de pago y envíos', 'SEO técnico y velocidad'],
+	},
+	{
+		title: 'CRMs y paneles',
+		color: '#3eb0f9',
+		ink: '#1a1a1a',
+		items: ['Gestión de clientes y pedidos', 'Paneles a medida', 'Integración con APIs externas'],
+	},
+	{
+		title: 'Crons y automatización',
+		color: '#00aa47',
+		ink: '#1a1a1a',
+		items: ['Tareas programadas fiables', 'Sincronizaciones de datos', 'Monitorización y alertas'],
+	},
+	{
+		title: 'APIs e integraciones',
+		color: '#ff5500',
+		ink: '#1a1a1a',
+		items: ['APIs REST para terceros', 'Integración con DGT y TECDOC', 'Arquitectura multi-tenant'],
+	},
+];
+---
+
+<section id="servicios">
+	<div class="wrap" data-reveal>
+		<div class="sec-head">
+			<span class="sec-num">03</span>
+			<h2>Servicios</h2>
+		</div>
+		<p class="sec-sub">Lo mismo que uso en mis propios productos, disponible para tu proyecto.</p>
+		<div class="svc-grid">
+			{services.map((s) => (
+				<div class="svc" style={`--sc: ${s.color}; --sc-ink: ${s.ink}`}>
+					<h3>{s.title}</h3>
+					<ul>{s.items.map((i) => <li>{i}</li>)}</ul>
+				</div>
+			))}
+		</div>
+	</div>
+</section>

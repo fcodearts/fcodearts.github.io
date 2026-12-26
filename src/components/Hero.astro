@@ -1,0 +1,40 @@
+---
+const stats = [
+	{ n: '+20', label: 'repositorios' },
+	{ n: '5', label: 'empresas reales con productos nuestros' },
+	{ n: '+10', label: 'años de experiencia en informática — de la automoción a cualquier sector' },
+];
+const marquee = 'PRODUCTOS A TU MEDIDA ✦ E-COMMERCE ✦ SAAS MULTI-TENANT ✦ APIS ✦ AUTOMATIZACIÓN ✦ INTELIGENCIA ARTIFICIAL ✦ CRMS A MEDIDA ✦ INTEGRACIONES ✦ PWA ✦ WEB SCRAPING ✦ ';
+---
+
+<section class="hero" id="top">
+	<div class="wrap hero-grid">
+		<div class="hero-copy">
+			<h1>Construyo productos web <em>para tu empresa</em>.</h1>
+			<p class="lead">
+				E-commerce, CRMs, SaaS, integraciones y automatizaciones. No maquetas:
+				productos reales en producción — catálogos de más de 1.000.000 de
+				artículos, SaaS multi-tenant y código que aguanta usuarios de verdad.
+				Cuéntame qué necesita tu empresa y lo construimos.
+			</p>
+			<p class="hero-links">
+				<a class="btn" href="#contacto">Hablemos de tu proyecto</a>
+				<a class="btn ghost" href="#proyectos">Ver proyectos</a>
+			</p>
+			<div class="hero-stats">
+				{stats.map((s) => (
+					<div class="hero-stat">
+						<b>{s.n}</b>
+						<span>{s.label}</span>
+					</div>
+				))}
+			</div>
+		</div>
+	</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+	<div class="marquee-track">
+		<span>{marquee}{marquee}{marquee}{marquee}</span><span>{marquee}{marquee}{marquee}{marquee}</span>
+	</div>
+</div>

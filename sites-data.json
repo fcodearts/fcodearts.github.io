@@ -1,0 +1,46 @@
+{
+  "captured": "2026-12-23 via Playwright MCP",
+  "desguacedesbox": {
+    "url": "https://www.desguacedesbox.com",
+    "title": "DesguaceDesbox - Recambios de Vehículos al Mejor Precio",
+    "tech": "Next.js",
+    "facts": [
+      "Más de 100.000 recambios de segunda mano",
+      "Piezas originales con garantía",
+      "Envío 24-72h a toda España",
+      "Catálogo por 29 marcas (Mercedes, BMW, VW, Renault...)",
+      "Campañas de descuento (20%)",
+      "Sección 'Últimas piezas añadidas' y 'Vehículos en campaña'",
+      "Reseñas de clientes",
+      "SEO: OG images 1200x630, robots index/follow"
+    ]
+  },
+  "recambiolegal": {
+    "url": "https://recambiolegal.com",
+    "title": "Directorio de recambios de desguaces verificados en España",
+    "tech": "Next.js + PWA instalable",
+    "facts": [
+      "Más de 940.000 piezas de desguace en España",
+      "Búsqueda por referencia OEM, marca o modelo",
+      "Solo desguaces CAT autorizados con número oficial",
+      "Sin intermediarios",
+      "Los desguaces suben sus recambios gratis (marketplace)",
+      "Secciones: Explorar, Guardados, Desguaces, Categorías más buscadas, Últimas piezas"
+    ]
+  },
+  "btvecloud": {
+    "url": "https://btvecloud.com",
+    "title": "BTVE Cloud — Bajas telemáticas de vehículos para CAT",
+    "tech": "Next.js",
+    "facts": [
+      "Plataforma multi-tenant para bajas telemáticas (BTVE) ante la DGT",
+      "Flujo de 4 pasos: 3 datos del vehículo -> validación DGT -> firma del titular desde el móvil -> firma propia y envío",
+      "Registro de auditoría con integridad encadenada",
+      "Firma electrónica eIDAS",
+      "Esquema Nacional de Seguridad (ENS)",
+      "Directriz VEH 2025/1 integrada",
+      "Credenciales por tenant, acceso de inspección para la DGT",
+      "API documentada para software de gestión + Panel del CAT"
+    ]
+  }
+}

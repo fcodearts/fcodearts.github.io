@@ -1,0 +1,56 @@
+---
+interface Repo {
+	name: string;
+	description: string | null;
+	language: string | null;
+	stargazers_count: number;
+	updated_at: string;
+	html_url: string;
+}
+
+let repos: Repo[] = [];
+let error = false;
+try {
+	const res = await fetch('https://api.github.com/users/fcodearts/repos?per_page=100&sort=pushed');
+	if (res.ok) {
+		const data = await res.json();
+		repos = data
+			.filter((r: Repo) => !r.fork && r.name !== 'fcodearts')
+			.slice(0, 6);
+	} else {
+		error = true;
+	}
+} catch {
+	error = true;
+}
+---
+
+<section id="github">
+	<div class="wrap" data-reveal>
+		<div class="sec-head">
+			<span class="sec-num">02</span>
+			<h2>Código abierto</h2>
+		</div>
+		<p class="sec-sub">Repositorios públicos, sincronizados al construir el sitio.</p>
+		<a class="gh-head-link" href="https://github.com/fcodearts?tab=repositories" target="_blank" rel="noopener">github.com/fcodearts ↗</a>
+		<div class="index" style="margin-top: 10px;">
+			{error && (
+				<p style="color: var(--muted); padding: 18px 0;">
+					Lista no disponible en este build — visita
+					<a href="https://github.com/fcodearts?tab=repositories" target="_blank" rel="noopener">github.com/fcodearts</a>.
+				</p>
+			)}
+			{repos.map((repo) => (
+				<a class="repo-row" href={repo.html_url} target="_blank" rel="noopener">
+					<span class="repo-name">{repo.name}</span>
+					<span class="repo-desc">{repo.description || '—'}</span>
+					<span class="repo-meta">
+						{repo.language && <span>{repo.language} · </span>}
+						{repo.stargazers_count > 0 && <span>★{repo.stargazers_count} · </span>}
+						{repo.updated_at.slice(0, 10)}
+					</span>
+				</a>
+			))}
+		</div>
+	</div>
+</section>

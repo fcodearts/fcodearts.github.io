@@ -1,0 +1,153 @@
+---
+const projects = [
+	{
+		num: '01',
+		name: 'DesguaceDesbox',
+		url: 'https://www.desguacedesbox.com',
+		img: '/img/desguacedesbox.png',
+		color: '#6265cb',
+		ink: '#f7f7f7',
+		desc: 'E-commerce de recambios de vehículo de segunda mano con más de 100.000 referencias: catálogo por 29 marcas, campañas de descuento y envíos con garantía en 24-72h a toda España.',
+		tags: ['Next.js', 'E-commerce', '100k+ refs', 'SEO'],
+	},
+	{
+		num: '02',
+		name: 'RecambioLegal',
+		url: 'https://recambiolegal.com',
+		img: '/img/recambiolegal.png',
+		color: '#00aa47',
+		ink: '#1a1a1a',
+		desc: 'Marketplace de recambios de desguaces verificados: más de 940.000 piezas localizables por referencia OEM, marca o modelo. Solo CAT autorizados, sin intermediarios; los desguaces publican gratis.',
+		tags: ['Next.js', 'PWA', '940k+ piezas', 'Marketplace'],
+	},
+	{
+		num: '03',
+		name: 'BTVE Cloud',
+		url: 'https://btvecloud.com',
+		img: '/img/btvecloud.png',
+		color: '#3eb0f9',
+		ink: '#1a1a1a',
+		desc: 'SaaS multi-tenant para bajas telemáticas ante la DGT: firma del titular desde el móvil, auditoría con integridad encadenada, eIDAS, ENS y Directriz VEH 2025/1. API documentada.',
+		tags: ['Next.js', 'SaaS', 'eIDAS', 'API'],
+	},
+	{
+		num: '04',
+		name: 'EINAE',
+		url: 'https://einae.es',
+		img: '/img/einae.png',
+		color: '#ff5500',
+		ink: '#1a1a1a',
+		desc: 'Consultoría administrativa en Tavernes de la Valldigna: gestión de expedientes con la Administración — urbanismo, licencias, subvenciones, contratación pública y tributos en Valencia y la Safor.',
+		tags: ['WordPress', 'SEO local', 'Servicios'],
+	},
+	{
+		num: '05',
+		name: 'Manada de Juegos',
+		url: 'https://fcodearts.github.io/manada-de-juegos/',
+		img: '/img/manada.png',
+		color: '#ffa61e',
+		ink: '#1a1a1a',
+		desc: 'Portal de juegos para peques de 3 a 10 años: minijuegos jugables en el navegador, sin instalación, publicados gratis en GitHub Pages. Pensado para usar en clase y en casa.',
+		tags: ['GitHub Pages', 'JavaScript', 'Infantil'],
+	},
+	{
+		num: '06',
+		name: 'Este portfolio',
+		url: 'https://fcodearts.github.io',
+		img: '/img/portfolio.png',
+		color: '#f7f7f7',
+		ink: '#1a1a1a',
+		desc: 'El sitio que estás viendo: Astro estático, capturas en vivo de los productos, tema claro/oscuro y enlaces directos a los repositorios. Construido y desplegado por mí.',
+		tags: ['Astro', 'GitHub Pages', 'Diseño propio'],
+	},
+];
+
+// Repos privados del owner — generados con `gh repo list fcodearts --limit 100`
+// (la API pública no los expone sin token). Ordenados por última actualización.
+const privRepos = [
+	{ name: 'RUSTDPRO', lang: 'PLpgSQL', date: '2026-12-18', desc: 'ERP de DesguacePro en Rust' },
+	{ name: 'mac-llm-server', lang: 'Python', date: '2026-12-04', desc: 'Ansible para Mac Pro 5,1 con Ubuntu: Obsidian, discos y chat' },
+	{ name: 'recambiolegal', lang: 'TypeScript', date: '2026-11-12', desc: 'Web de anuncios para desguaces' },
+	{ name: 'DesguacePro', lang: 'TypeScript', date: '2026-11-12', desc: 'SaaS de desguaces' },
+	{ name: 'DESBOXWEBAPP', lang: 'TypeScript', date: '2026-11-12', desc: 'Deploy de frontend y backend' },
+	{ name: 'desboxweb', lang: 'TypeScript', date: '2026-11-09', desc: 'Web del desguace Desbox' },
+	{ name: 'tecscrap', lang: 'TypeScript', date: '2026-11-02', desc: 'De ScraperServNext al ERP' },
+	{ name: 'botwebdesbox', lang: 'JavaScript', date: '2026-10-30', desc: 'Bot web' },
+	{ name: 'contacusi', lang: 'TypeScript', date: '2026-10-26', desc: 'Sistema de contabilidad' },
+	{ name: 'desbox-api', lang: 'TypeScript', date: '2026-10-01', desc: 'API para la webapp Desbox' },
+	{ name: 'DesboxApp', lang: 'TypeScript', date: '2026-09-28', desc: 'App del desguace Desbox' },
+	{ name: 'Desbox-Deploy', lang: 'Shell', date: '2026-09-28', desc: 'Deploy de Desbox en Ubuntu Server' },
+	{ name: 'BTVECLOUD', lang: 'TypeScript', date: '2026-09-25', desc: 'Plataforma BTVE Cloud' },
+	{ name: 'molidelpas-static', lang: 'JavaScript', date: '2026-07-30', desc: 'Web estática de Molindel Pas' },
+	{ name: 'verifactu', lang: 'Python', date: '2026-07-21', desc: 'Gestión de facturas para Hacienda y contabilidad' },
+	{ name: 'proxmox', lang: 'HTML', date: '2026-05-18', desc: 'Proyecto Proxmox en Geekcom' },
+	{ name: 'certbajas', lang: 'Python', date: '2026-05-04', desc: 'Tampermonkey de sincronización de bajas certificadas' },
+	{ name: 'red-rising-instituto', lang: 'GDScript', date: '2026-04-24', desc: 'Proyecto de juego Red Rising' },
+	{ name: 'highestprices', lang: 'Python', date: '2026-01-14', desc: 'Comparador de precios de desguaces' },
+	{ name: 'atelier-eclat', lang: 'HTML', date: '2025-10-24', desc: 'Web de Atelier Éclat' },
+];
+
+// Repos públicos del owner — visibles sin token en github.com/fcodearts
+const pubRepos = [
+	{ name: 'manada-de-juegos', lang: 'HTML', date: '2026-12-23', desc: 'Portal de juegos para peques de 3 a 10 años, publicado en GitHub Pages' },
+	{ name: 'molidelpas-deploy-parts', lang: '—', date: '2026-07-31', desc: 'Partes del despliegue estático de Molindel Pas' },
+	{ name: 'AmanecerRojoUE', lang: 'C++', date: '2026-05-04', desc: 'Juego en Unreal Engine' },
+	{ name: 'tecdes', lang: 'HTML', date: '2026-02-25', desc: 'API de consulta de matrícula y datos TECDOC' },
+	{ name: 'fcodearts', lang: '—', date: '2025-12-13', desc: 'Repositorio de perfil' },
+];
+---
+
+<section id="proyectos">
+	<div class="wrap" data-reveal>
+		<div class="sec-head">
+			<span class="sec-num">01</span>
+			<h2>Proyectos en producción</h2>
+		</div>
+		<p class="sec-sub">Productos propios, no demos: cada uno resuelve un problema real con usuarios, datos e integraciones.</p>
+		<div class="cards">
+			{projects.map((p) => (
+				<a class="pcard" href={p.url} target="_blank" rel="noopener" style={`--pc: ${p.color}; --pc-ink: ${p.ink}`}>
+					<span class="pcard-head">
+						{p.name}
+						<span class="num">{p.num} ↗</span>
+					</span>
+					<img src={p.img} alt={`Captura de ${p.name}`} loading="lazy" />
+					<span class="pcard-body">
+						<p>{p.desc}</p>
+						<span class="pcard-tags">{p.tags.map((t) => <span>{t}</span>)}</span>
+					</span>
+				</a>
+			))}
+		</div>
+
+		<div class="priv-block" data-reveal>
+			<h3 class="priv-title">Repos privados <span>({privRepos.length})</span></h3>
+			<p class="priv-note">El trabajo del día a día que no se publica: el código que sostiene los productos de arriba.</p>
+			<div class="priv-grid">
+				{privRepos.map((r) => (
+					<div class="priv-row">
+						<span class="priv-name">{r.name}</span>
+						<span class="priv-badge">PRIVADO</span>
+						<span class="priv-desc">{r.desc}</span>
+						<span class="priv-meta">{r.lang} · act. {r.date}</span>
+					</div>
+				))}
+			</div>
+		</div>
+
+		<div class="priv-block" data-reveal>
+			<h3 class="priv-title">Repos públicos <span>({pubRepos.length})</span></h3>
+			<p class="priv-note">El resto del código abierto vive en <a href="https://github.com/fcodearts?tab=repositories" target="_blank" rel="noopener">github.com/fcodearts</a>.</p>
+			<div class="priv-grid">
+				{pubRepos.map((r) => (
+					<a class="priv-row" href={`https://github.com/fcodearts/${r.name}`} target="_blank" rel="noopener">
+						<span class="priv-name">{r.name}</span>
+						<span class="priv-badge pub">PÚBLICO</span>
+						<span class="priv-desc">{r.desc}</span>
+						<span class="priv-meta">{r.lang} · act. {r.date}</span>
+					</a>
+				))}
+			</div>
+		</div>
+	</div>
+</section>
