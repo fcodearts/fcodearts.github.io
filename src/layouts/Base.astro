@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+
+interface Props { title?: string; description?: string; }
+const {
+	title = 'FcodeArts — Productos web para tu empresa | E-commerce, SaaS y Automatización',
+	description = 'Construyo productos web para empresas: e-commerce, CRMs, SaaS, integraciones y automatizaciones con IA. Productos reales en producción. Ingeniería Informática (EPSA) y Máster en IA (Big School).',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es" data-theme="dark">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:type" content="website" />
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<script is:inline>
+			document.documentElement.classList.add('js');
+			const saved = localStorage.getItem('theme');
+			if (saved) document.documentElement.dataset.theme = saved;
+		</script>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;800&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<slot />
+		<script is:inline>
+			const revealEls = document.querySelectorAll('[data-reveal]');
+			if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+				const io = new IntersectionObserver(
+					(entries) => {
+						for (const e of entries) {
+							if (e.isIntersecting) {
+								e.target.classList.add('revealed');
+								io.unobserve(e.target);
+							}
+						}
+					},
+					{ threshold: 0.06 }
+				);
+				revealEls.forEach((el) => io.observe(el));
+			} else {
+				revealEls.forEach((el) => el.classList.add('revealed'));
+			}
+		</script>
+	</body>
+</html>
