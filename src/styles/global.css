@@ -86,7 +86,7 @@ img { max-width: 100%; display: block; }
 .nav-links a.nav-cta { font-size: 0.8rem; padding: 7px 14px; color: var(--on-accent); }
 
 /* ---------- hero ---------- */
-.hero { padding: 84px 0 56px; position: relative; }
+.hero { padding: 112px 0 96px; position: relative; }
 .hero::before {
 	content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
 	background: radial-gradient(520px 360px at 12% 18%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
@@ -181,14 +181,14 @@ h1 em {
 .btn.ghost { background: var(--bg); color: var(--ink); }
 
 /* ---------- secciones ---------- */
-section { padding: 72px 0; }
-.sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+section { padding: 112px 0; }
+.sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
 .sec-num { font-family: var(--font-mono); font-size: 0.9rem; color: var(--accent); font-weight: 500; }
 .sec-head h2 {
 	font-family: var(--font-display); font-weight: 800;
 	font-size: clamp(1.7rem, 3.2vw, 2.4rem); letter-spacing: -0.02em;
 }
-.sec-sub { color: var(--muted); margin-bottom: 34px; max-width: 60ch; }
+.sec-sub { color: var(--muted); margin-bottom: 52px; max-width: 60ch; }
 .gh-head-link { font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent); }
 .gh-head-link:hover { text-decoration: underline; }
 
@@ -236,22 +236,19 @@ section { padding: 72px 0; }
 .faq-item[open] summary::after { content: '–'; }
 .faq-item p { padding: 0 4px 16px; color: var(--muted); font-size: 0.92rem; line-height: 1.6; max-width: 70ch; }
 
-/* ---------- sobre mí ---------- */
-.about-name { font-weight: 800; font-size: clamp(1.5rem, 3.2vw, 2.2rem); letter-spacing: -0.01em; margin-bottom: 28px; }
-.about-grid { display: grid; grid-template-columns: 0.85fr 1fr 1fr; gap: 26px; }
-.about-grid > div {
-	border: 1px solid var(--rule); border-radius: 0;
-	box-shadow: 4px 4px 0 0 var(--shadow);
-	background: var(--bg); padding: 22px;
-}
-.about-grid .about-photo { padding: 0; overflow: hidden; }
-.about-grid .about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-.label {
-	font-family: var(--font-mono); font-size: 0.78rem; font-weight: 500;
-	color: var(--accent); margin-bottom: 12px; letter-spacing: 0.04em;
-}
-.about-grid p { color: var(--muted); font-size: 0.94rem; margin-bottom: 8px; }
-.about-grid strong { color: var(--ink); }
+/* ---------- quién está detrás ---------- */
+.about-grid { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 72px; align-items: start; margin-top: 48px; }
+.about-photo { border: 1px solid var(--rule); box-shadow: 8px 8px 0 0 var(--accent); }
+.about-photo img { width: 100%; height: auto; }
+.about-text { max-width: 58ch; }
+.about-name { font-weight: 800; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.01em; line-height: 1.2; margin-bottom: 14px; }
+.about-title { font-weight: 800; font-size: 1.15rem; color: var(--accent); }
+.about-school { color: var(--muted); }
+.label { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 500; color: var(--accent); letter-spacing: 0.04em; margin-bottom: 14px; }
+.about-text .label { border-top: 1px solid var(--rule); padding-top: 28px; margin-top: 36px; }
+.about-text p { line-height: 1.75; }
+.about-text .label ~ p { color: var(--muted); margin-bottom: 12px; }
+.about-text strong { color: var(--ink); }
 
 /* ---------- footer (siempre oscuro) ---------- */
 .footer { background: #1a1a1a; color: #f7f7f7; border-top: 6px solid var(--accent); padding: 64px 0 32px; }
@@ -280,9 +277,12 @@ section { padding: 72px 0; }
 	.svc-item { grid-template-columns: 48px 190px 1fr; gap: 16px; }
 	.hero-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
 	.repo-row { grid-template-columns: 1fr; gap: 4px; }
-	.about-grid { grid-template-columns: 1fr; }
+	.about-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+	.about-photo { max-width: 360px; }
 }
 @media (max-width: 620px) {
+	section { padding: 72px 0; }
+	.hero { padding: 56px 0 64px; }
 	.footer-cols { grid-template-columns: 1fr; }
 	.term-body li img { width: 64px; height: 40px; }
 	.nav-links a:not(.gh-icon):not(.nav-cta) { display: none; }
