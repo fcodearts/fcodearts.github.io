@@ -8,13 +8,23 @@ const zonas = ['Ontinyent y la Vall d\'Albaida', 'Valencia', 'Alicante', 'En rem
 	<div class="wrap" data-reveal>
 		<div class="footer-cta">
 			<div>
-				<h2>¿Hablamos?</h2>
-				<p class="intro">Una llamada para entender qué necesita tu negocio. Precio y plazo por escrito antes de empezar.</p>
+				<h2>Cuéntanos tu caso</h2>
+				<p class="intro">Explícanos qué necesita tu negocio y te respondemos. Precio y plazo por escrito antes de empezar.</p>
+				<p class="footer-phone">
+					<a class="btn ghost wa-footer" href="https://wa.me/34639694311" target="_blank" rel="noopener">💬 Escríbenos por WhatsApp</a>
+				</p>
 			</div>
-			<p class="footer-phone">
-				<a class="btn" href="tel:+34639694311">Llamar: 639 69 43 11</a>
-				<a class="btn ghost wa-footer" href="https://wa.me/34639694311" target="_blank" rel="noopener">WhatsApp</a>
-			</p>
+			<form class="contact-form" action="https://formsubmit.co/peugeoterok@gmail.com" method="POST">
+				<p class="form-ok" id="enviado" role="status">✓ Mensaje enviado. Te respondemos pronto.</p>
+				<input type="hidden" name="_subject" value="Nuevo caso desde la web de FcodeArts" />
+				<input type="hidden" name="_next" value="https://fcodearts.github.io/#enviado" />
+				<input type="text" name="_honey" class="form-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+				<label>Nombre<input type="text" name="nombre" autocomplete="name" required /></label>
+				<label>Tu correo<input type="email" name="email" autocomplete="email" required /></label>
+				<label>¿Qué necesitas?<textarea name="mensaje" rows="5" required></textarea></label>
+				<button class="btn" type="submit">Enviar</button>
+				<p class="form-note">Usamos tus datos solo para responderte. El envío se hace a través de FormSubmit.</p>
+			</form>
 		</div>
 
 		<div class="footer-cols">
@@ -43,5 +53,3 @@ const zonas = ['Ontinyent y la Vall d\'Albaida', 'Valencia', 'Alicante', 'En rem
 		</div>
 	</div>
 </footer>
-
-<a class="wa-float" href="https://wa.me/34639694311" target="_blank" rel="noopener">💬 WhatsApp</a>

@@ -254,7 +254,17 @@ section { padding: 112px 0; }
 .footer { background: #1a1a1a; color: #f7f7f7; border-top: 6px solid var(--accent); padding: 64px 0 32px; }
 .footer h2 { font-weight: 800; font-size: clamp(2rem, 4.5vw, 3.2rem); letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 10px; }
 .footer .intro { color: #b8b4ac; max-width: 46ch; }
-.footer-cta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding-bottom: 40px; border-bottom: 1px solid #44423d; }
+.footer-cta { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; padding-bottom: 56px; border-bottom: 1px solid #44423d; }
+.footer-cta .footer-phone { margin-top: 28px; }
+.contact-form { display: flex; flex-direction: column; gap: 18px; }
+.contact-form label { display: flex; flex-direction: column; gap: 6px; font-family: var(--font-mono); font-size: 0.8rem; color: #b8b4ac; }
+.contact-form input, .contact-form textarea { font: inherit; font-size: 1rem; color: #f7f7f7; background: #242424; border: 1px solid #8b877e; border-radius: 0; padding: 12px; width: 100%; }
+.contact-form textarea { resize: vertical; }
+.contact-form .btn { align-self: flex-start; }
+.form-trap { display: none; }
+.form-note { font-size: 0.78rem; color: #8b877e; }
+.form-ok { display: none; color: #00aa47; font-weight: 800; }
+.form-ok:target { display: block; }
 .footer-phone { display: flex; gap: 14px; flex-wrap: wrap; }
 .footer .btn { border-color: #f7f7f7; box-shadow: 3px 3px 0 0 #f7f7f7; }
 .footer .btn.ghost { background: #1a1a1a; color: #f7f7f7; }
@@ -263,9 +273,6 @@ section { padding: 112px 0; }
 .footer-cols li { font-size: 0.9rem; color: #b8b4ac; margin-bottom: 8px; }
 .footer a:not(.btn):hover { color: #f7f7f7; text-decoration: underline; }
 .footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #44423d; padding-top: 22px; font-family: var(--font-mono); font-size: 0.75rem; color: #8b877e; }
-
-/* ---------- contacto flotante (móvil) ---------- */
-.wa-float { display: none; }
 
 /* ---------- reveal ---------- */
 .js [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
@@ -284,16 +291,10 @@ section { padding: 112px 0; }
 	section { padding: 72px 0; }
 	.hero { padding: 56px 0 64px; }
 	.footer-cols { grid-template-columns: 1fr; }
+	.footer-cta { grid-template-columns: minmax(0, 1fr); gap: 36px; }
 	.term-body li img { width: 64px; height: 40px; }
 	.nav-links a:not(.gh-icon):not(.nav-cta) { display: none; }
 	.hero-list { grid-template-columns: 1fr; }
-	.wa-float {
-		display: block; position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 60;
-		font-family: var(--font-mono); font-weight: 500; font-size: 0.88rem; padding: 12px 18px;
-		background: var(--green); color: var(--on-color);
-		border: 1px solid var(--rule); box-shadow: 3px 3px 0 0 var(--shadow);
-	}
-	.footer { padding-bottom: 104px; }
 	.wa-footer { display: none; }
 	.svc-item { grid-template-columns: 1fr; gap: 6px; }
 	.hero-stats { flex-direction: column; }
