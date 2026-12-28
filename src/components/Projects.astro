@@ -58,19 +58,6 @@ const projects = [
 	},
 ];
 
-// Repos privados del owner — generados con `gh repo list fcodearts --limit 100`
-// (la API pública no los expone sin token). Ordenados por última actualización.
-const privRepos = [
-	{ name: 'RUSTDPRO', desc: 'ERP para desguaces — gestión completa del negocio' },
-	{ name: 'DesboxWebApp', desc: 'Plataforma web del desguace Desbox' },
-	{ name: 'BTVECLOUD', desc: 'SaaS de bajas telemáticas ante la DGT' },
-	{ name: 'RecambioLegal', desc: 'Marketplace de recambios de desguaces' },
-	{ name: 'DesboxAPI', desc: 'API para la app del desguace' },
-	{ name: 'ContaCusi', desc: 'Sistema de contabilidad' },
-	{ name: 'VeriFactu', desc: 'Gestión de facturas para Hacienda' },
-	{ name: 'TecScrap', desc: 'Web scraping y sincronización de catálogos' },
-];
-
 ---
 
 <section id="proyectos">
@@ -82,18 +69,5 @@ const privRepos = [
 		<p class="sec-sub">Productos propios, no demos: cada uno resuelve un problema real con usuarios, datos e integraciones.</p>
 		<Terminal projects={projects} />
 
-		<div class="priv-block" data-reveal>
-			<h3 class="priv-title">Código privado <span>({privRepos.length})</span></h3>
-			<p class="priv-note">El trabajo del día a día: el código que sostiene los productos de arriba.</p>
-			<div class="priv-grid">
-				{privRepos.map((r) => (
-					<div class="priv-row">
-						<span class="priv-name">{r.name}</span>
-						<span class="priv-badge">PRIVADO</span>
-						<span class="priv-desc">{r.desc}</span>
-					</div>
-				))}
-			</div>
-		</div>
 	</div>
 </section>

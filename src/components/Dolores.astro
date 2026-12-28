@@ -1,0 +1,23 @@
+---
+// Solo CSS (radios + :has), funciona sin JavaScript
+const dolores = [
+	{ q: 'Apunto pedidos a mano', a: 'Los pedidos entran solos desde tu tienda online y quedan guardados en un panel, con su cliente y su estado.' },
+	{ q: 'No me encuentran en internet', a: 'Una web rápida, pensada para que te encuentren en Google quienes buscan lo que vendes en tu zona.' },
+	{ q: 'Copio datos entre programas', a: 'Conecto tus programas para que los datos pasen solos de uno a otro, sin teclearlos dos veces.' },
+	{ q: 'Preparar envíos me come el día', a: 'Portes calculados y envíos gestionados desde un mismo sitio, con transportistas como CTT Express o MRW.' },
+];
+---
+
+<div class="dolores">
+	<fieldset class="wrap">
+		<legend>¿Qué te quita tiempo?</legend>
+		<div class="dolores-ops">
+			{dolores.map((d, i) => (
+				<label><input type="radio" name="dolor" id={`dolor-${i}`} checked={i === 0} />{d.q}</label>
+			))}
+		</div>
+		<div aria-live="polite">
+			{dolores.map((d) => <p class="dolores-sol">{d.a} <a href="#contacto">Cuéntame tu caso →</a></p>)}
+		</div>
+	</fieldset>
+</div>

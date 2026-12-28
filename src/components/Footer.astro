@@ -1,21 +1,46 @@
 ---
 const year = new Date().getFullYear();
+const servicios = ['Tiendas online', 'CRMs y paneles', 'Automatización de tareas', 'APIs e integraciones'];
+const zonas = ['Ontinyent y la Vall d\'Albaida', 'Valencia', 'Alicante', 'En remoto para toda España'];
 ---
 
 <footer class="footer" id="contacto">
 	<div class="wrap" data-reveal>
-		<h2>¿Hablamos?</h2>
-		<p class="intro">Abierto a proyectos web, integraciones y todo lo que implique poner código en producción. Llámame o escríbeme:</p>
-		<p class="footer-phone">
-			<a class="btn" href="tel:+34639694311">📞 Llamar: +34 639 69 43 11</a>
-			<a class="btn ghost wa-footer" href="https://wa.me/34639694311" target="_blank" rel="noopener">💬 WhatsApp</a>
-		</p>
-		<p class="footer-location">📍 Ontinyent (Valencia) — para empresas de Valencia, Alicante y alrededores · También en remoto para toda España</p>
-		<p class="footer-links">
-			<a href="https://github.com/fcodearts" target="_blank" rel="noopener">GitHub ↗</a>
-			<a href="https://github.com/fcodearts?tab=repositories" target="_blank" rel="noopener">Repositorios ↗</a>
-		</p>
-		<p class="copyright">© {year} fcodearts — construido con Astro, desplegado en GitHub Pages</p>
+		<div class="footer-cta">
+			<div>
+				<h2>¿Hablamos?</h2>
+				<p class="intro">Una llamada para entender qué necesita tu negocio. Precio y plazo por escrito antes de empezar.</p>
+			</div>
+			<p class="footer-phone">
+				<a class="btn" href="tel:+34639694311">Llamar: 639 69 43 11</a>
+				<a class="btn ghost wa-footer" href="https://wa.me/34639694311" target="_blank" rel="noopener">WhatsApp</a>
+			</p>
+		</div>
+
+		<div class="footer-cols">
+			<div>
+				<h3 class="label">Servicios</h3>
+				<ul>{servicios.map((s) => <li><a href="#servicios">{s}</a></li>)}</ul>
+			</div>
+			<div>
+				<h3 class="label">Dónde trabajamos</h3>
+				<ul>{zonas.map((z) => <li>{z}</li>)}</ul>
+			</div>
+			<div>
+				<h3 class="label">En esta web</h3>
+				<ul>
+					<li><a href="#proyectos">Proyectos</a></li>
+					<li><a href="#sobre-mi">Sobre mí</a></li>
+					<li><a href="#local">Preguntas frecuentes</a></li>
+					<li><a href="https://github.com/fcodearts" target="_blank" rel="noopener">GitHub ↗</a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="footer-base">
+			<p>© {year} FcodeArts · Ontinyent (Valencia)</p>
+			<a href="#top">Volver arriba ↑</a>
+		</div>
 	</div>
 </footer>
 

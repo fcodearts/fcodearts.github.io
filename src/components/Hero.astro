@@ -1,7 +1,9 @@
 ---
+import Dolores from './Dolores.astro';
+
 const stats = [
-	{ n: '+1M', label: 'de artículos en las tiendas y buscadores que he creado' },
-	{ n: '5', label: 'empresas reales con productos míos' },
+	{ n: '+1M', label: 'de artículos en las tiendas y buscadores que hemos creado' },
+	{ n: '5', label: 'empresas reales con productos nuestros' },
 	{ n: '+10', label: 'años de experiencia en informática' },
 ];
 const ventajas = [
@@ -10,7 +12,6 @@ const ventajas = [
 	'En persona en Ontinyent y comarca, Valencia y Alicante',
 	'En remoto para toda España',
 ];
-const marquee = 'TIENDAS ONLINE ✦ WEBS PARA EMPRESAS ✦ PROGRAMAS A MEDIDA ✦ GESTIÓN DE CLIENTES Y PEDIDOS ✦ PAGOS Y ENVÍOS ✦ AUTOMATIZACIÓN DE TAREAS ✦ INTELIGENCIA ARTIFICIAL ✦ ';
 ---
 
 <section class="hero" id="top">
@@ -42,8 +43,4 @@ const marquee = 'TIENDAS ONLINE ✦ WEBS PARA EMPRESAS ✦ PROGRAMAS A MEDIDA �
 	</div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-	<div class="marquee-track">
-		<span>{marquee}{marquee}{marquee}{marquee}</span><span>{marquee}{marquee}{marquee}{marquee}</span>
-	</div>
-</div>
+<Dolores />
