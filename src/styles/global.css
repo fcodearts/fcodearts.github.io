@@ -269,9 +269,13 @@ section { padding: 112px 0; }
 .footer .btn { border-color: #f7f7f7; box-shadow: 3px 3px 0 0 #f7f7f7; }
 .footer .btn.ghost { background: #1a1a1a; color: #f7f7f7; }
 .footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding: 36px 0; }
-.footer-cols .label { color: #3eb0f9; }
-.footer-cols li { font-size: 0.9rem; color: #b8b4ac; margin-bottom: 8px; }
-.footer a:not(.btn):hover { color: #f7f7f7; text-decoration: underline; }
+.footer-cols .label { color: #f7f7f7; }
+/* colores de la web en orden; el violeta va aclarado para leerse sobre oscuro */
+.footer-cols li { font-size: 0.9rem; color: #8b8ee6; margin-bottom: 8px; }
+.footer-cols li:nth-child(4n+2) { color: #3eb0f9; }
+.footer-cols li:nth-child(4n+3) { color: #00aa47; }
+.footer-cols li:nth-child(4n) { color: #ff5500; }
+.footer a:not(.btn):hover { text-decoration: underline; }
 .footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #44423d; padding-top: 22px; font-family: var(--font-mono); font-size: 0.75rem; color: #8b877e; }
 
 /* ---------- reveal ---------- */
