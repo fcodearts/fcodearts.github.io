@@ -1,26 +1,25 @@
 ---
-const proyectos = [
-	{ name: 'desguacedesbox', url: 'https://www.desguacedesbox.com', info: 'tienda online · +100.000 piezas' },
-	{ name: 'recambiolegal', url: 'https://recambiolegal.com', info: 'buscador · +940.000 referencias' },
-	{ name: 'btvecloud', url: 'https://btvecloud.com', info: 'bajas de vehículos en la DGT' },
-	{ name: 'einae', url: 'https://einae.es', info: 'gestión de trámites' },
-	{ name: 'manada-de-juegos', url: 'https://fcodearts.github.io/manada-de-juegos/', info: 'juegos para peques' },
-];
+interface Proyecto { name: string; url: string; desc: string; img: string; color: string; tags: string[]; }
+const { projects } = Astro.props as { projects: Proyecto[] };
 ---
 
-<div class="term" role="group" aria-label="Proyectos en producción, en formato terminal">
+<div class="term">
 	<div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>fcodearts@ontinyent</span></div>
 	<div class="term-body">
-		<p class="term-cmd" style="--d: 0.6s; --n: 18"><span>ls ./en-produccion</span></p>
+		<p class="term-cmd" style="--d: 0.3s; --n: 18"><span>ls ./en-produccion</span></p>
 		<ul>
-			{proyectos.map((p, i) => (
-				<li class="term-line" style={`--d: ${1.7 + i * 0.35}s`}>
-					<a href={p.url} target="_blank" rel="noopener">{p.name}</a>
-					<span>{p.info}</span>
+			{projects.map((p, i) => (
+				<li class="term-line" style={`--d: ${1.3 + i * 0.2}s; --pc: ${p.color}`}>
+					<img src={p.img} alt={`Captura de ${p.name}`} width="96" height="60" loading="lazy" />
+					<div>
+						<a href={p.url} target="_blank" rel="noopener">{p.name} ↗</a>
+						<p>{p.desc}</p>
+						<span class="term-tags">{p.tags.map((t) => <span>[{t}]</span>)}</span>
+					</div>
 				</li>
 			))}
 		</ul>
-		<p class="term-cmd" style="--d: 3.7s; --n: 16"><span>./tu-proyecto.sh</span></p>
-		<p class="term-line" style="--d: 4.8s">¿Qué necesita tu negocio? <a href="#contacto">Cuéntamelo →</a><b class="term-cursor" aria-hidden="true"></b></p>
+		<p class="term-cmd" style="--d: 2.7s; --n: 16"><span>./tu-proyecto.sh</span></p>
+		<p class="term-line" style="--d: 3.7s">¿Qué necesita tu negocio? <a class="term-cta" href="#contacto">Cuéntamelo →</a><b class="term-cursor" aria-hidden="true"></b></p>
 	</div>
 </div>
