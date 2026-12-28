@@ -10,7 +10,7 @@ const keywords = 'desarrollo web ontinyent, diseño web ontinyent, creación web
 ---
 
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -45,8 +45,13 @@ const keywords = 'desarrollo web ontinyent, diseño web ontinyent, creación web
 		<link rel="icon" type="image/png" href="/favicon.png" />
 		<script is:inline>
 			document.documentElement.classList.add('js');
-			const saved = localStorage.getItem('theme');
-			if (saved) document.documentElement.dataset.theme = saved;
+			// Por defecto claro, a menos que el usuario haya guardado preferencia
+			if (!localStorage.getItem('theme')) {
+				document.documentElement.dataset.theme = 'light';
+			} else {
+				const saved = localStorage.getItem('theme');
+				document.documentElement.dataset.theme = saved;
+			}
 		</script>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
