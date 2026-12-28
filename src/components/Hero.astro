@@ -1,26 +1,35 @@
 ---
 const stats = [
-	{ n: '+20', label: 'repositorios' },
-	{ n: '5', label: 'empresas reales con productos nuestros' },
-	{ n: '+10', label: 'años de experiencia en informática — de la automoción a cualquier sector' },
+	{ n: '+1M', label: 'de artículos en las tiendas y buscadores que he creado' },
+	{ n: '5', label: 'empresas reales con productos míos' },
+	{ n: '+10', label: 'años de experiencia en informática' },
 ];
-const marquee = 'PRODUCTOS A TU MEDIDA ✦ E-COMMERCE ✦ SAAS MULTI-TENANT ✦ APIS ✦ AUTOMATIZACIÓN ✦ INTELIGENCIA ARTIFICIAL ✦ CRMS A MEDIDA ✦ INTEGRACIONES ✦ PWA ✦ WEB SCRAPING ✦ ';
+const ventajas = [
+	'Precio y plazo por escrito antes de empezar',
+	'Hablas directamente con quien programa',
+	'En persona en Ontinyent y comarca, Valencia y Alicante',
+	'En remoto para toda España',
+];
+const marquee = 'TIENDAS ONLINE ✦ WEBS PARA EMPRESAS ✦ PROGRAMAS A MEDIDA ✦ GESTIÓN DE CLIENTES Y PEDIDOS ✦ PAGOS Y ENVÍOS ✦ AUTOMATIZACIÓN DE TAREAS ✦ INTELIGENCIA ARTIFICIAL ✦ ';
 ---
 
 <section class="hero" id="top">
 	<div class="wrap hero-grid">
 		<div class="hero-copy">
-			<h1>Construyo productos web <em>para tu empresa</em>.</h1>
+			<h1>Webs, tiendas online y programas a medida <em>para empresas de Ontinyent y Valencia</em>.</h1>
 			<p class="lead">
-				E-commerce, CRMs, SaaS, integraciones y automatizaciones.
-				Productos reales en producción — catálogos de más de 1.000.000 de
-				artículos, SaaS multi-tenant y código que aguanta usuarios de verdad.
-				Hablemos de tu proyecto.
+				Vende por internet, ten tus clientes y pedidos en un solo sitio y deja
+				de copiar datos a mano. Ya he creado tiendas y buscadores con más de
+				1.000.000 de artículos que funcionan cada día. Cuéntame qué necesita
+				tu negocio.
 			</p>
 			<p class="hero-links">
 				<a class="btn" href="#contacto">Hablemos de tu proyecto</a>
-				<a class="btn ghost" href="#proyectos">Ver proyectos</a>
+				<a class="btn ghost" href="tel:+34639694311">Llamar: 639 69 43 11</a>
 			</p>
+			<ul class="hero-list">
+				{ventajas.map((v) => <li>{v}</li>)}
+			</ul>
 			<div class="hero-stats">
 				{stats.map((s) => (
 					<div class="hero-stat">

@@ -3,10 +3,9 @@ import '../styles/global.css';
 
 interface Props { title?: string; description?: string; }
 const {
-	title = 'FcodeArts — Desarrollo web y ecommerce en Ontinyent, Valencia y Alicante',
-	description = 'Consultor informático en Ontinyent (Valencia): webs, tiendas online (ecommerce), CRMs, SaaS e integraciones con IA para empresas de Ontinyent, Valencia y Alicante. Productos reales en producción; también en remoto para toda España.',
+	title = 'Diseño web y tiendas online en Ontinyent | FcodeArts',
+	description = 'Webs, tiendas online y programas a medida para empresas de Ontinyent, Valencia y Alicante. Precio y plazo por escrito. Llama al 639 69 43 11.',
 } = Astro.props;
-const keywords = 'desarrollo web ontinyent, consultor informático ontinyent, tiendas online ontinyent, webs en ontinyent, ecommerce ontinyent, diseño web ontinyent, creación web valencia, desarrollo web alicante, páginas web para empresas, e-commerce valencia, saas valencia, automatización ia, crm a medida';
 ---
 
 <!doctype html>
@@ -19,13 +18,17 @@ const keywords = 'desarrollo web ontinyent, consultor informático ontinyent, ti
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="es_ES" />
+		<meta property="og:site_name" content="FcodeArts" />
+		<meta name="theme-color" content="#f4f2ec" />
+		<link rel="apple-touch-icon" href="/img/logo-glyph.png" />
 		<meta property="og:url" content="https://fcodearts.github.io/" />
 		<meta property="og:image" content="https://fcodearts.github.io/img/og-fcodearts.png" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="FcodeArts, desarrollo web en Ontinyent" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="canonical" href="https://fcodearts.github.io/" />
-		<meta name="keywords" content={keywords} />
 		<meta name="geo.region" content="ES-VC" />
 		<meta name="geo.placename" content="Ontinyent" />
 		<meta name="geo.position" content="38.8175;-0.6036" />
@@ -35,9 +38,11 @@ const keywords = 'desarrollo web ontinyent, consultor informático ontinyent, ti
 			name: 'FcodeArts',
 			description,
 			url: 'https://fcodearts.github.io/',
+			image: 'https://fcodearts.github.io/img/og-fcodearts.png',
+			logo: 'https://fcodearts.github.io/img/logo-glyph.png',
 			telephone: '+34639694311',
 			founder: { '@type': 'Person', name: 'Jose Efren Mico Montagud' },
-			address: { '@type': 'PostalAddress', addressLocality: 'Ontinyent', addressRegion: 'Comunitat Valenciana', addressCountry: 'ES' },
+			address: { '@type': 'PostalAddress', addressLocality: 'Ontinyent', postalCode: '46870', addressRegion: 'Comunitat Valenciana', addressCountry: 'ES' },
 			geo: { '@type': 'GeoCoordinates', latitude: 38.8175, longitude: -0.6036 },
 			areaServed: [
 				{ '@type': 'City', name: 'Ontinyent' },

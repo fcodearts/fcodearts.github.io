@@ -4,7 +4,7 @@ const projects = [
 		num: '01',
 		name: 'DesguaceDesbox',
 		url: 'https://www.desguacedesbox.com',
-		img: '/img/desguacedesbox.png',
+		img: '/img/desguacedesbox.webp',
 		color: '#6265cb',
 		ink: '#f7f7f7',
 		desc: 'Tienda online de recambios de coche: más de 100.000 piezas, envío en 24-72h a toda España con garantía.',
@@ -14,7 +14,7 @@ const projects = [
 		num: '02',
 		name: 'RecambioLegal',
 		url: 'https://recambiolegal.com',
-		img: '/img/recambiolegal.png',
+		img: '/img/recambiolegal.webp',
 		color: '#00aa47',
 		ink: '#1a1a1a',
 		desc: 'Buscador de recambios: encuentra tu pieza en desguaces verificados. Más de 940.000 referencias, sin intermediarios.',
@@ -24,7 +24,7 @@ const projects = [
 		num: '03',
 		name: 'BTVE Cloud',
 		url: 'https://btvecloud.com',
-		img: '/img/btvecloud.png',
+		img: '/img/btvecloud.webp',
 		color: '#3eb0f9',
 		ink: '#1a1a1a',
 		desc: 'Haz la baja de tu vehículo en la DGT desde el móvil: firma digital, sin papeleo ni filas.',
@@ -34,17 +34,17 @@ const projects = [
 		num: '04',
 		name: 'EINAE',
 		url: 'https://einae.es',
-		img: '/img/einae.png',
+		img: '/img/einae.webp',
 		color: '#ff5500',
 		ink: '#1a1a1a',
-		desc: 'Gestión administrativa para ayuntamientos y empresas: licencias, subvenciones y.trámites con la Administración.',
+		desc: 'Gestión administrativa para ayuntamientos y empresas: licencias, subvenciones y trámites con la Administración.',
 		tags: ['WordPress', 'SEO local'],
 	},
 	{
 		num: '05',
 		name: 'Manada de Juegos',
 		url: 'https://fcodearts.github.io/manada-de-juegos/',
-		img: '/img/manada.png',
+		img: '/img/manada.webp',
 		color: '#ffa61e',
 		ink: '#1a1a1a',
 		desc: 'Portal de juegos para peques de 3 a 10 años: minijuegos en el navegador, sin instalación. Para usar en clase o en casa.',
@@ -54,7 +54,7 @@ const projects = [
 		num: '06',
 		name: 'Este portfolio',
 		url: 'https://fcodearts.github.io',
-		img: '/img/portfolio.png',
+		img: '/img/portfolio.webp',
 		color: '#f7f7f7',
 		ink: '#1a1a1a',
 		desc: 'Construido con Astro y desplegado en GitHub Pages. Diseño propio, tema claro/oscuro y capturas en vivo de los productos.',
@@ -91,7 +91,7 @@ const privRepos = [
 						{p.name}
 						<span class="num">{p.num} ↗</span>
 					</span>
-					<img src={p.img} alt={`Captura de ${p.name}`} loading="lazy" />
+					<img src={p.img} alt={`Captura de ${p.name}`} width="800" height="500" loading="lazy" />
 					<span class="pcard-body">
 						<p>{p.desc}</p>
 						<span class="pcard-tags">{p.tags.map((t) => <span>{t}</span>)}</span>
