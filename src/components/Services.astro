@@ -1,29 +1,9 @@
 ---
 const services = [
-	{
-		title: 'E-commerce',
-		color: '#6265cb',
-		ink: '#f7f7f7',
-		items: ['Tiendas con catálogo grande', 'Pasarelas de pago y portes', 'Gestión de envíos y logística: CTT Express, MRW…', 'SEO técnico y velocidad'],
-	},
-	{
-		title: 'CRMs y paneles',
-		color: '#3eb0f9',
-		ink: '#1a1a1a',
-		items: ['Gestión de clientes y pedidos', 'Paneles a medida', 'Integración con APIs externas'],
-	},
-	{
-		title: 'Crons y automatización',
-		color: '#00aa47',
-		ink: '#1a1a1a',
-		items: ['Tareas programadas fiables', 'Sincronizaciones de datos', 'Monitorización y alertas'],
-	},
-	{
-		title: 'APIs e integraciones',
-		color: '#ff5500',
-		ink: '#1a1a1a',
-		items: ['APIs REST para terceros', 'Integración con DGT y TECDOC', 'Arquitectura multi-tenant'],
-	},
+	{ title: 'E-commerce', items: ['Tiendas con catálogo grande', 'Pasarelas de pago y portes', 'Gestión de envíos y logística: CTT Express, MRW…', 'SEO técnico y velocidad'] },
+	{ title: 'CRMs y paneles', items: ['Gestión de clientes y pedidos', 'Paneles a medida', 'Integración con APIs externas'] },
+	{ title: 'Crons y automatización', items: ['Tareas programadas fiables', 'Sincronizaciones de datos', 'Monitorización y alertas'] },
+	{ title: 'APIs e integraciones', items: ['APIs REST para terceros', 'Integración con DGT y TECDOC', 'Arquitectura multi-tenant'] },
 ];
 ---
 
@@ -34,11 +14,12 @@ const services = [
 			<h2>Servicios</h2>
 		</div>
 		<p class="sec-sub">Lo mismo que uso en mis propios productos, disponible para tu proyecto.</p>
-		<div class="svc-grid">
-			{services.map((s) => (
-				<div class="svc" style={`--sc: ${s.color}; --sc-ink: ${s.ink}`}>
-					<h3>{s.title}</h3>
-					<ul>{s.items.map((i) => <li>{i}</li>)}</ul>
+		<div class="svc-index">
+			{services.map((s, i) => (
+				<div class="svc-row">
+					<span class="svc-num">{String(i + 1).padStart(2, '0')}</span>
+					<h3 class="svc-title">{s.title}</h3>
+					<p class="svc-items">{s.items.join(' · ')}</p>
 				</div>
 			))}
 		</div>
