@@ -278,6 +278,13 @@ section { padding: 112px 0; }
 .footer a:not(.btn):hover { text-decoration: underline; }
 .footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #44423d; padding-top: 22px; font-family: var(--font-mono); font-size: 0.75rem; color: #8b877e; }
 
+/* ---------- página local ---------- */
+.land-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 36px; list-style: none; }
+.land-card { border: 1px solid var(--rule); box-shadow: 4px 4px 0 0 var(--shadow); padding: 24px; }
+.land-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.land-card p { color: var(--muted); font-size: 0.94rem; }
+@media (max-width: 960px) { .land-grid { grid-template-columns: 1fr; } }
+
 /* ---------- reveal ---------- */
 .js [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
 .js [data-reveal].revealed { opacity: 1; transform: none; }

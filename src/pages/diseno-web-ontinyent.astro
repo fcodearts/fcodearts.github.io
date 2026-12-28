@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+const tipos = [
+	{ t: 'Web de empresa', d: 'Para que quien busca tu actividad en Ontinyent te encuentre, vea lo que haces y te escriba.' },
+	{ t: 'Tienda online', d: 'Catálogo, pasarela de pago, portes y envíos, desde pocos productos hasta catálogos muy grandes.' },
+	{ t: 'Programa a medida', d: 'Panel para clientes y pedidos, o conexión entre los programas que ya usas.' },
+];
+const pasos = [
+	{ t: 'Nos cuentas tu caso', d: 'Por WhatsApp o con el formulario. Si estás en la comarca, podemos vernos en persona.' },
+	{ t: 'Presupuesto por escrito', d: 'Precio y plazo cerrados antes de empezar.' },
+	{ t: 'Primera versión', d: 'Publicamos pronto una versión que ya funciona y la mejoramos contigo.' },
+];
+---
+
+<Base
+	title="Páginas web en Ontinyent | Diseño web y tiendas online · FcodeArts"
+	description="Hacemos páginas web y tiendas online en Ontinyent y la Vall d'Albaida. Precio y plazo por escrito antes de empezar. Cuéntanos tu caso."
+	path="/diseno-web-ontinyent/"
+>
+	<Nav />
+	<main>
+		<section id="top">
+			<div class="wrap">
+				<h1>Páginas web en <em>Ontinyent</em></h1>
+				<p class="sec-sub">Diseñamos y programamos webs, tiendas online y programas a medida para empresas y comercios de Ontinyent, la Vall d'Albaida, Alcoy y alrededores. Detrás está Jose Efren Mico Montagud, ingeniero informático por la EPSA de Alcoy.</p>
+				<p class="hero-links">
+					<a class="btn" href="#contacto">Pide presupuesto</a>
+					<a class="btn ghost" href="/#proyectos">Ver proyectos reales</a>
+				</p>
+			</div>
+		</section>
+
+		<section>
+			<div class="wrap">
+				<div class="sec-head"><h2>Qué hacemos</h2></div>
+				<div class="land-grid">
+					{tipos.map((x) => <div class="land-card"><h3>{x.t}</h3><p>{x.d}</p></div>)}
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<div class="wrap">
+				<div class="sec-head"><h2>Cómo trabajamos</h2></div>
+				<ol class="land-grid">
+					{pasos.map((x) => <li class="land-card"><h3>{x.t}</h3><p>{x.d}</p></li>)}
+				</ol>
+			</div>
+		</section>
+
+		<section>
+			<div class="wrap">
+				<div class="sec-head"><h2>Webs que ya funcionan</h2></div>
+				<p class="sec-sub">
+					<a href="https://www.desguacedesbox.com" target="_blank" rel="noopener"><u>DesguaceDesbox</u></a>, tienda online con más de 100.000 recambios;
+					<a href="https://recambiolegal.com" target="_blank" rel="noopener"><u>RecambioLegal</u></a>, buscador de piezas de desguace, y
+					<a href="https://einae.es" target="_blank" rel="noopener"><u>EINAE</u></a>, gestión administrativa para ayuntamientos y empresas.
+				</p>
+			</div>
+		</section>
+	</main>
+	<Footer />
+</Base>
