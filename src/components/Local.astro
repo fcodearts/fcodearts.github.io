@@ -1,0 +1,48 @@
+---
+const faqs = [
+	{
+		q: '¿Cuánto cuesta una tienda online (ecommerce) en Ontinyent?',
+		a: 'Depende del catálogo y de las integraciones: una tienda con pasarela de pago, portes y envíos gestionables se presupuesta cerrado tras una llamada. En todos mis proyectos el precio y el plazo van por escrito antes de empezar, sin sorpresas.',
+	},
+	{
+		q: '¿Trabajáis con empresas de Valencia y Alicante?',
+		a: 'Sí. Con base en Ontinyent (Valencia) doy servicio presencial en la comarca —Ontinyent, la Vall d\'Albaida y alrededores—, en Valencia capital y en Alicante; y remoto para toda España.',
+	},
+	{
+		q: '¿Qué hace un consultor informático para un negocio local?',
+		a: 'Traduce necesidades del negocio (ventas, pedidos, clientes, envíos) en producto: web o tienda online, CRM, automatizaciones e integraciones con lo que ya usas (gestoría, ERP, transportistas). Sin tecnicismos: hablas de tu negocio, yo me encargo del código.',
+	},
+	{
+		q: '¿En qué plazo está un proyecto web?',
+		a: 'Las webs y tiendas se entregan en semanas, no meses: empiezo por un producto mínimo que ya vende y lo itero contigo. Puedes ver ejemplos reales en producción en mi portfolio.',
+	},
+];
+---
+
+<section id="local">
+	<div class="wrap" data-reveal>
+		<div class="sec-head">
+			<span class="sec-num">04</span>
+			<h2>Desarrollo web en Ontinyent, Valencia y Alicante</h2>
+		</div>
+		<p class="sec-sub">Consultor informático en Ontinyent (Valencia) para empresas de la comarca, Valencia y Alicante: webs, proyectos ecommerce y software a medida.</p>
+		<p class="local-copy">Si buscas <strong>webs en Ontinyent</strong> o una tienda online para vender, trabajo con negocios de Ontinyent, la Vall d\'Albaida, Valencia, Alicante y alrededores: desguaces, comercios y pymes que necesitan CRM, automatizar tareas o conectar sus sistemas. <strong>Proyectos ecommerce en Ontinyent</strong> y comarca con catálogo grande, pasarela de pago y envíos gestionables (CTT Express, MRW). Consultoría informática sin tecnicismos.</p>
+		<div class="faq">
+			{faqs.map((f, i) => (
+				<details class="faq-item" open={i === 0}>
+					<summary>{f.q}</summary>
+					<p>{f.a}</p>
+				</details>
+			))}
+		</div>
+	</div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+	'@context': 'https://***@type': 'FAQPage',
+	mainEntity: faqs.map((f) => ({
+		'@type': 'Question',
+		name: f.q,
+		acceptedAnswer: { '@type': 'Answer', text: f.a },
+	})),
+})} />

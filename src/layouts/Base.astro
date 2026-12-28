@@ -3,10 +3,10 @@ import '../styles/global.css';
 
 interface Props { title?: string; description?: string; }
 const {
-	title = 'FcodeArts — Desarrollo web en Ontinyent, Valencia y Alicante',
-	description = 'Estudio de producto web con base en Ontinyent (Valencia): construimos e-commerce, CRMs, SaaS, integraciones y automatizaciones con IA para empresas de Ontinyent, Valencia, Alicante y alrededores. Productos reales en producción; también en remoto para toda España.',
+	title = 'FcodeArts — Desarrollo web y ecommerce en Ontinyent, Valencia y Alicante',
+	description = 'Consultor informático en Ontinyent (Valencia): webs, tiendas online (ecommerce), CRMs, SaaS e integraciones con IA para empresas de Ontinyent, Valencia y Alicante. Productos reales en producción; también en remoto para toda España.',
 } = Astro.props;
-const keywords = 'desarrollo web ontinyent, diseño web ontinyent, creación web valencia, desarrollo web alicante, páginas web para empresas, e-commerce valencia, saas valencia, automatización ia, crm a medida';
+const keywords = 'desarrollo web ontinyent, consultor informático ontinyent, tiendas online ontinyent, webs en ontinyent, ecommerce ontinyent, diseño web ontinyent, creación web valencia, desarrollo web alicante, páginas web para empresas, e-commerce valencia, saas valencia, automatización ia, crm a medida';
 ---
 
 <!doctype html>
@@ -45,6 +45,14 @@ const keywords = 'desarrollo web ontinyent, diseño web ontinyent, creación web
 				{ '@type': 'City', name: 'Alicante' },
 				{ '@type': 'AdministrativeArea', name: 'Comunitat Valenciana' },
 			],
+			hasOfferCatalog: {
+				'@type': 'OfferCatalog',
+				name: 'Servicios web',
+				itemListElement: ['Tiendas online (ecommerce)', 'CRMs y paneles a medida', 'Crons y automatización', 'APIs e integraciones'].map((t) => ({
+					'@type': 'Offer',
+					itemOffered: { '@type': 'Service', name: t },
+				})),
+			},
 			sameAs: ['https://github.com/fcodearts'],
 		})} />
 		<link rel="icon" type="image/png" href="/favicon.png" />
