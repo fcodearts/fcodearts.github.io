@@ -75,11 +75,6 @@ const privRepos = [
 	{ name: 'TecScrap', desc: 'Web scraping y sincronización de catálogos' },
 ];
 
-// Repos públicos del owner — visibles sin token en github.com/fcodearts
-const pubRepos = [
-	{ name: 'manada-de-juegos', desc: 'Portal de juegos para peques de 3 a 10 años' },
-	{ name: 'tecdes', desc: 'API de consulta de matrícula y datos técnicos' },
-];
 ---
 
 <section id="proyectos">
@@ -115,20 +110,6 @@ const pubRepos = [
 						<span class="priv-badge">PRIVADO</span>
 						<span class="priv-desc">{r.desc}</span>
 					</div>
-				))}
-			</div>
-		</div>
-
-		<div class="priv-block" data-reveal>
-			<h3 class="priv-title">Código abierto <span>({pubRepos.length})</span></h3>
-			<p class="priv-note">El resto del código vive en <a href="https://github.com/fcodearts?tab=repositories" target="_blank" rel="noopener">github.com/fcodearts</a>.</p>
-			<div class="priv-grid">
-				{pubRepos.map((r) => (
-					<a class="priv-row" href={`https://github.com/fcodearts/${r.name}`} target="_blank" rel="noopener">
-						<span class="priv-name">{r.name}</span>
-						<span class="priv-badge pub">PÚBLICO</span>
-						<span class="priv-desc">{r.desc}</span>
-					</a>
 				))}
 			</div>
 		</div>
