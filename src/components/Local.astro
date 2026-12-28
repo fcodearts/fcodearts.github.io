@@ -39,7 +39,8 @@ const faqs = [
 </section>
 
 <script type="application/ld+json" set:html={JSON.stringify({
-	'@context': 'https://***@type': 'FAQPage',
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
 	mainEntity: faqs.map((f) => ({
 		'@type': 'Question',
 		name: f.q,
